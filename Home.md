@@ -12,5 +12,5 @@ To cleanup the generated files run:
 **./gradlew clean**
 
 # Running
-**java -jar build/libs/IMCDSL-all-1.0.jar **
+**java -jar build/libs/IMCDSL-all-1.0.jar**
 
