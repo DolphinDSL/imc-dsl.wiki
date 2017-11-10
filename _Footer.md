@@ -1,0 +1,1 @@
+Examples of scripts used in the application can be found at the folder examples/ under the root directory of the project.
