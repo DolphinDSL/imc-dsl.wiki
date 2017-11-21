@@ -25,5 +25,7 @@ To cleanup the generated files run:
 # Running
 
 
-**java -jar build/libs/IMCDSL-all-1.0.jar**
+(Under the root directory of the project)
+
+**java -jar IMCDSL-all-1.0.jar**
 
