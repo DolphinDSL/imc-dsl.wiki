@@ -11,7 +11,7 @@ On the project root directory run:
 To generate the library for IMC DSL (can be used in Neptus) run:
 
 
-**./gradlew IMC_DSL**
+**./gradlew plugin**
 
 
 (the output IMCDSL-groovy.jar will be placed in the lib folder under the root directory of the project)
