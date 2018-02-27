@@ -14,7 +14,7 @@ To generate the library for IMC DSL (can be used in Neptus) run:
 **./gradlew plugin**
 
 
-(the output IMCDSL-groovy-1.0.jar will be placed in the lib folder under the root directory of the project)
+(the output jar in /lib: imcplanDSL-1.0.jar must be placed in the [Neptus project](https://github.com/LSTS/neptus))
 
 
 To cleanup the generated files run:
