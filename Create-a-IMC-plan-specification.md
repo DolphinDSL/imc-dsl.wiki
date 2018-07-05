@@ -4,12 +4,13 @@ A IMC plan consists in a sequence of manuevers understood by the vehicles.
 Maneuvers supported by the DSL and their respective methods: 
 * Goto `goTo`
 * Loiter `loiter`
-* StationKeeping `skeeping`
+* Station Keeping `skeeping`
 * Popup `popup`
 * Launch `launch`
-* CompassCalibration `compassCalibration`
-* YoYo `yoyo`
+* Compass Calibration `compassCalibration`
+* Yo-Yo `yoyo`
 * Rows `rows`
+* Follow Path `followPath`
 
 In the definition of each maneuvers there is also support for global parameters as location, id, speed, z and payload requirements. Maneuvers specific parameters can also be defined and varies according to each maneuver specification.
 
